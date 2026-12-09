@@ -58,15 +58,10 @@ scripts/install-mcp.sh                # optional: vago-mcp for Claude Code or Co
 
 Apache 2.0.
 
-<details>
-<summary>❄</summary>
+<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents[.](#readme "Vago's call on the last minute: procrastination, 0.94. Hunting for a hare in a README footer is not work. One tap corrects it.")</sub>
 
 **24 Dec, 21:44.** Productive share: 4%. Top waste: watching other people wrap presents, 3 h 10 m.
 
 Vago was sure, and was overruled. New rule learned, valid one day a year.
-
-</details>
-
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents[.](#readme "Vago's call on the last minute: procrastination, 0.94. Hunting for a hare in a README footer is not work. One tap corrects it.")</sub>
 
 <!-- teyla:reviewed 2026-11-23 -->
