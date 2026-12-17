@@ -70,6 +70,8 @@ Vago was sure, and was overruled. New rule learned, valid one day a year.
 
 ---
 
+## Made by
+
 <p align="center">
   <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
 </p>
