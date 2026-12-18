@@ -79,9 +79,11 @@ unset _tlg_home _tlg_rc _tlg_remote _tlg_in _tlg_want _tlg_got _tlg_l _tlg_lsha 
 
 # >>> docs-only push: no build
 # A push whose commits change only documents cannot break the build, so it skips the check below and takes no
-# build slot on the shared Mac. Documents are Markdown files at the top level (README.md, CHANGELOG.md) and
-# Markdown or pictures under docs/. The leak gate above has already run. Everything else runs the full check:
-# any other path, a rename, a tag, a merge that brings or drops code, a remote tip this clone has not fetched.
+# build slot on the shared Mac. Documents are Markdown files at the top level (README.md, CHANGELOG.md),
+# Markdown or pictures under docs/, and pictures under .github/ (the README's images, such as .github/made-by.svg).
+# The leak gate above has already run. Everything else runs the full check: any other path (a workflow or any other
+# non-picture file in .github/ included), a rename, a tag, a merge that brings or drops code, a remote tip this clone
+# has not fetched.
 # PREPUSH_DOCS_SKIP=0 turns the skip off for one push.
 _do_refs=$(cat)
 _do_skip=1
@@ -114,7 +116,7 @@ $_do_files
 _DO_EOF
   )
   if [ -z "$_do_files" ]; then _do_skip=0; break; fi
-  if grep -qvE '^[^/]+\.md$|^docs/.+\.(md|png|jpe?g|gif|svg|webp)$' <<_DO_EOF
+  if grep -qvE '^[^/]+\.md$|^docs/.+\.(md|png|jpe?g|gif|svg|webp)$|^\.github/.+\.(png|jpe?g|gif|svg|webp)$' <<_DO_EOF
 $_do_files
 _DO_EOF
   then _do_skip=0; break; fi
