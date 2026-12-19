@@ -54,6 +54,16 @@ scripts/install-mcp.sh                # optional: vago-mcp for Claude Code or Co
 | [docs/AI.md](docs/AI.md) | Siri, Shortcuts and the read-only MCP server |
 | [docs/RELEASE.md](docs/RELEASE.md) | iPhone build and TestFlight |
 
+## Privacy
+
+Vago has no server, no analytics and no account. The data stays on the devices and in your iCloud key-value store, and the AI judge runs on the Mac. The privacy manifest declares no tracking and no collected data types.
+
+Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#privacy) and [iOS/PrivacyInfo.xcprivacy](iOS/PrivacyInfo.xcprivacy).
+
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 Apache 2.0.
